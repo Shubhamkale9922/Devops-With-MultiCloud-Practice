@@ -1,0 +1,33 @@
+**14. Create a role and assign permissions (3 scenarios - EC2, Lambda, Switch Role)**
+
+**16. Create 2 IAM Users (test1 and test2)**
+- Test1 assign IAMFULLPERMISSIONS
+- Test2 assign IAMREADONLYACCESS
+
+Logout and login with test1 and verify IAM permissions.
+
+Logout and login with test2 and verify IAM permissions.
+
+**17. Create IAM User (test3)**
+
+This user should be able to only:
+- Create Users
+- List Users
+- Get Users
+- Get Groups
+- Create Group
+- List Group
+- Update User
+- Update Group
+
+→ Attach this Policy to test3 user.
+
+Logout and login with test3 and verify permissions what test3 can do or cannot do [if you get any error, add the action in the JSON policy].
+
+**Switch Roles (Account ID):**
+Create a test IAM User in your friend's account using Switch Role (while creating role, attach IAM permissions).
+
+**Create Analyzer (External) and Delete it.**
+
+Reference:
+https://medium.com/tensult/aws-policies-with-examples-8340661d35e9
