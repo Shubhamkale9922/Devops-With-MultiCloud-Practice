@@ -1,0 +1,39 @@
+********************
+IMAGES and SNAPSHOTS TASKS
+**********************
+Launch a windows instance -->login to that instance --> create some files on desktop --> From Console --> Create image --> launch instance from the image you just created --> login to the newly created instance(password?) --> Check the files
+
+Launch Linux EC2 instance and do praticals with linux AMI
+
+Create a Image from Linux EC2 instance
+
+Copy the image to another ireland region(use Linux Image) --> once verified(dont wait until available), delete/deregister the image in ireland region (deregister)
+
+Encrypt the image --> use copy option --> check encryption option --> create image  --> From this Encrypted image launch ec2 instance --> login and see the difference
+
+Copy the Normal image to the same region
+
+Copy the encrypted image to same region(working? ) and the same in another region (?)
+
+Copy the Snapshot(Linux Snapshot) to another region --> once verified(dont wait until available) ,delete the snapshot
+
+Encrypt the Snapshot and share it to the other AWS account ?
+
+Try share the image and snapshot to another account
+
+Try share the encrypted image to antoher account?
+
+Create a image from the snapshot
+
+Archive snapshot and restore it again(Dont do, it will take 24 hours and billable)
+
+Delete the snapshot aand restore it again
+Delete the AMI's aand restore it again
+
+Recycle bin (assign tag to AMI and Snapshot, Create a retention rule --> delete the image, snapshot, and recover)
+Recyclebin (Get all resources to recyclebin)
+Delete the Recyclebin Retention Rule
+
+Terminate EC2 instances, Delete images, Delete snapshots, Delete RecycleBin Rules
+
+FYI: While you do Encyrption tasks, it might get error but that is expected.
